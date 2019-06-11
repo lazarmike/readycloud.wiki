@@ -1,0 +1,1 @@
+ReadyCloud CRM is a cloud-powered suite of integrated software solutions for online retailers. Its core programming language is Python, with some of our products based on PHP 7. 
