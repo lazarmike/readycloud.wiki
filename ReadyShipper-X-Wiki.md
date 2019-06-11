@@ -1,0 +1,1 @@
+This is the host/starter page for ReadyShipper X [shipping software](https://www.readycloud.com/readyshipper-shipping-software). We will be updating this page with important notes and developer updates, as well as integration updates for our core partners. Please stay tuned for future updates.
